@@ -1,6 +1,6 @@
 # ittybitty shaders
 
-74 WebGL2 shaders I wrote from scratch for [ittybitty.dev](https://ittybitty.dev). Each one is a single ES module with no dependencies. They share a small runtime that stops drawing when the canvas scrolls offscreen or the tab goes to the background, caps the pixel ratio, and shows a still frame to anyone who has asked their system for reduced motion.
+75 WebGL2 shaders I wrote from scratch for [ittybitty.dev](https://ittybitty.dev). Each one is a single ES module with no dependencies. They share a small runtime that stops drawing when the canvas scrolls offscreen or the tab goes to the background, caps the pixel ratio, and shows a still frame to anyone who has asked their system for reduced motion.
 
 You can play with every one of them, controls and all, at **[ittybitty.dev](https://ittybitty.dev)**.
 
@@ -27,7 +27,7 @@ If you'd rather stay in HTML, put `ittybitty-shader.js` in the same folder and u
 No build step? jsDelivr serves every release straight from this repo, and the imports resolve on their own:
 
 ```js
-import { aurora } from 'https://cdn.jsdelivr.net/gh/blakecyze/ittybitty-shaders@v2026.11.09/shaders/aurora.js';
+import { aurora } from 'https://cdn.jsdelivr.net/gh/blakecyze/ittybitty-shaders@v2026.12.03/shaders/aurora.js';
 ```
 
 There's a bare page for each shader in [`examples/`](examples). Browsers won't load ES modules from a `file://` address, so open them through a local server (`npx serve` is enough).
@@ -103,6 +103,7 @@ There's a bare page for each shader in [`examples/`](examples). Browsers won't l
 | <a href="https://ittybitty.dev/shaders/halftone"><img src="https://ittybitty.dev/og/halftone.jpg" width="240" alt="Halftone"></a> | **[Halftone](https://ittybitty.dev/shaders/halftone)**<br>An image as print: one ink of dots, or four rotated CMYK screens.<br>[`halftone.js`](shaders/halftone.js) · [example](examples/halftone.html) |
 | <a href="https://ittybitty.dev/shaders/topography"><img src="https://ittybitty.dev/og/topography.jpg" width="240" alt="Topography"></a> | **[Topography](https://ittybitty.dev/shaders/topography)**<br>Contour lines of a slowly shifting landscape.<br>[`topography.js`](shaders/topography.js) · [example](examples/topography.html) |
 | <a href="https://ittybitty.dev/shaders/heatmap"><img src="https://ittybitty.dev/og/heatmap.jpg" width="240" alt="Heatmap"></a> | **[Heatmap](https://ittybitty.dev/shaders/heatmap)**<br>A word or a photo seen through a thermal camera, radiating and shimmering.<br>[`heatmap.js`](shaders/heatmap.js) · [example](examples/heatmap.html) |
+| <a href="https://ittybitty.dev/shaders/wrap"><img src="https://ittybitty.dev/og/wrap.jpg" width="240" alt="Wrap"></a> | **[Wrap](https://ittybitty.dev/shaders/wrap)**<br>Heat through a false-colour camera: rings, streaks and rainbow bands in moving film grain.<br>[`wrap.js`](shaders/wrap.js) · [example](examples/wrap.html) |
 | <a href="https://ittybitty.dev/shaders/gradient-map"><img src="https://ittybitty.dev/og/gradient-map.jpg" width="240" alt="Gradient Map"></a> | **[Gradient Map](https://ittybitty.dev/shaders/gradient-map)**<br>Recolour an image, or any layer stack, through your gradient.<br>[`gradient-map.js`](shaders/gradient-map.js) · [example](examples/gradient-map.html) |
 | <a href="https://ittybitty.dev/shaders/afterimage"><img src="https://ittybitty.dev/og/afterimage.jpg" width="240" alt="Afterimage"></a> | **[Afterimage](https://ittybitty.dev/shaders/afterimage)**<br>Turns a photo into a long-exposure dream: smeared, ghosted, cooled, burning and grainy.<br>[`afterimage.js`](shaders/afterimage.js) · [example](examples/afterimage.html) |
 | <a href="https://ittybitty.dev/shaders/dusk"><img src="https://ittybitty.dev/og/dusk.jpg" width="240" alt="Dusk"></a> | **[Dusk](https://ittybitty.dev/shaders/dusk)**<br>Turns a photo into a blue-hour memory: out of focus, glowing, hazy and grainy.<br>[`dusk.js`](shaders/dusk.js) · [example](examples/dusk.html) |
@@ -113,7 +114,7 @@ There's a bare page for each shader in [`examples/`](examples). Browsers won't l
 
 ## Changelog
 
-The latest release is **v2026.11.09**. Every release is listed in [CHANGELOG.md](CHANGELOG.md).
+The latest release is **v2026.12.03**. Every release is listed in [CHANGELOG.md](CHANGELOG.md).
 
 ## Licence
 

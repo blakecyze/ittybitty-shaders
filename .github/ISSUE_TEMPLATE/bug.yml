@@ -74,6 +74,7 @@ body:
         - Halftone
         - Topography
         - Heatmap
+        - Wrap
         - Gradient Map
         - Afterimage
         - Dusk
@@ -103,4 +104,4 @@ body:
     attributes:
       label: Release
       description: The tag you're using. Leave blank if you copied the files from main.
-      placeholder: v2026.11.09
+      placeholder: v2026.12.03

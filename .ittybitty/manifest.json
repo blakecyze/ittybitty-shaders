@@ -1,10 +1,11 @@
 {
-  "version": "v2026.11.09",
-  "latest": "Dusk added",
+  "version": "v2026.12.03",
+  "latest": "Wrap added",
   "releases": [
     "v2026.10.28",
     "v2026.11.07",
-    "v2026.11.09"
+    "v2026.11.09",
+    "v2026.12.03"
   ],
   "files": {
     "shaders/afterimage.js": "786a1eefbc6012c8",
@@ -88,6 +89,7 @@
     "shaders/wagara.js": "fe9d017b8c2d367f",
     "shaders/warp-tunnel.js": "173a0d4778e5b7d0",
     "shaders/water.js": "864f5a547ad69976",
-    "shaders/watercolour.js": "fb20b5128aa3f17c"
+    "shaders/watercolour.js": "fb20b5128aa3f17c",
+    "shaders/wrap.js": "d826def4e1ce18e9"
   }
 }
